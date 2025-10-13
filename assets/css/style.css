@@ -4,6 +4,12 @@
   box-sizing: border-box;
 }
 
+:root {
+    --main-color: #f1c40f;
+    --tier-bg: #1e1e2f;
+    --light-gray: #ecf0f1;
+}
+
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -73,8 +79,7 @@ img {
 }
 
 .cta-button {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
+  background: var(--main-color);
   padding: 0.7rem 1.5rem;
   border: none;
   border-radius: 25px;
@@ -91,7 +96,7 @@ img {
 /* Hero Section */
 .hero {
   padding: 120px 0 80px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: var(--tier-bg);
   color: white;
   text-align: center;
   position: relative;
@@ -267,7 +272,7 @@ img {
 /* Universe Section */
 .universe {
   padding: 80px 0;
-  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  background: var(--tier-bg);
   color: white;
 }
 
@@ -365,8 +370,7 @@ img {
 }
 
 .play-now-button {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
+  background: var(--main-color);
   padding: 1.2rem 3rem;
   border: none;
   border-radius: 30px;
