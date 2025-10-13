@@ -1,3 +1,11 @@
+// bouton de redirection
+const playRedirection = document.querySelectorAll(".play-game");
+playRedirection.forEach(playButton => {
+  playButton.addEventListener("click", () => {
+    window.location = "#play-now-button";
+  })
+})
+
 // Animation d'apparition au scroll
 const observerOptions = {
   threshold: 0.1,
