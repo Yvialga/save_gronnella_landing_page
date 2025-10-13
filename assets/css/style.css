@@ -55,6 +55,7 @@ img {
   font-size: 1.5rem;
   font-weight: bold;
   color: #4a5568;
+  
 }
 
 .logo::before {
@@ -98,6 +99,11 @@ img {
 .hero {
   padding: 100px 0 40px;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 120px 0 80px;
+  background: url(../img/background.png);
+  background-size: cover;
+  background-position: 50% 25%;
+  background-repeat: no-repeat;
   color: white;
   text-align: center;
   overflow: none;
@@ -146,7 +152,7 @@ img {
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 3rem;
+  gap: 20rem;
   align-items: center;
   margin-top: 3rem;
 }
