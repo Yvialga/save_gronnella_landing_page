@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Save Gronnella - Viens Sauver la Princesse</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/script.js" defer></script>
   </head>
   <body>
+
     <header>
       <nav class="container">
         <div class="logo">
-          <img src="assets/img/gronnella-la-majestueuse.png">
-          <h1>Save Gronnella</h1>
+          <img src="assets/img/gronnella-la-majestueuse.png" alt="Portrait de Gronnella">
+          <p>Save Gronnella</p>
         </div>
         <ul class="nav-links">
           <li><a href="#jouer">Jouer</a></li>
@@ -24,28 +25,30 @@
       </nav>
     </header>
 
-    <section class="hero">
-      <div class="container">
-        <div class="hero-content">
-          <h1>Viens Sauver la Princesse</h1>
-          <p>
-            Plongez dans une aventure épique où votre courage déterminera le
-            destin du royaume
-          </p>
-
-          <div class="hero-grid">
-            <div>
-              <button class="adventure-button">
-                <span>⚔️</span>
-                Commencer l'Aventure
-              </button>
-            </div>
-
-            <div class="video-placeholder">
-              <div class="play-button">▶</div>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Viens Sauver la Princesse</h1>
+            <p>
+              Plongez dans une aventure épique où votre courage déterminera le
+              destin du royaume
+            </p>
+  
+            <div class="hero-grid">
               <div>
-                <strong>Vidéo de Présentation</strong><br />
-                <small>3 secondes</small>
+                <button id="adventure-button">
+                  <span>⚔️</span>
+                  Commencer l'Aventure
+                </button>
+              </div>
+
+              <div class="video-placeholder">
+                <div id="play-button">▶</div>
+                  <div>
+                    <strong>Vidéo de Présentation</strong>
+                    <small>3 secondes</small>
+                  </div>
               </div>
             </div>
           </div>
@@ -112,35 +115,36 @@
             <div class="ennemies-card">🐉Dragons ancestraux</div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="final-cta">
-      <div class="container">
-        <h2>Votre Aventure Commence Maintenant</h2>
-        <p>
-          La princesse compte sur vous. Le royaume a besoin d'un héros.
-          Serez-vous celui qui changera l'histoire ?
-        </p>
-
-        <button class="play-now-button">
-          <span>🎮</span>
-          JOUER
-        </button>
-
-        <div class="features-list">
-          <span>✓ 100% Gratuit</span>
-          <span>⚡ Téléchargement Instantané</span>
-          <span>🔒 Sécurisé</span>
+      </section>
+  
+      <section class="final-cta">
+        <div class="container">
+          <h2>Votre Aventure Commence Maintenant</h2>
+          <p>
+            La princesse compte sur vous. Le royaume a besoin d'un héros.
+            Serez-vous celui qui changera l'histoire ?
+          </p>
+  
+          <button id="play-now-button">
+            <span>🎮</span>
+            JOUER
+          </button>
+  
+          <div class="features-list">
+            <span>✓ 100% Gratuit</span>
+            <span>⚡ Téléchargement Instantané</span>
+            <span>🔒 Sécurisé</span>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
+
 
     <footer>
       <div class="container">
         <div class="footer-content">
           <div class="footer-section">
-            <h3>👑 Princess Quest</h3>
+            <h3>👑 Save Gronnella</h3>
             <p>L'aventure RPG qui redéfinit l'héroïsme fantastique</p>
           </div>
 
@@ -172,7 +176,7 @@
           </div>
         </div>
 
-        <div class="footer-bottom">© 2025 Princess. Tous droits réservés.</div>
+        <div class="footer-bottom">Save Gronnella © 2025.</div>
       </div>
     </footer>
   </body>
