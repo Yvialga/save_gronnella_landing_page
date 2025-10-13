@@ -54,7 +54,6 @@ img {
   font-size: 1.5rem;
   font-weight: bold;
   color: #4a5568;
-  width:
 }
 
 .logo::before {
@@ -151,7 +150,7 @@ img {
   margin-top: 3rem;
 }
 
-.adventure-button {
+#adventure-button {
   background: rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(10px);
   color: white;
@@ -167,7 +166,7 @@ img {
   gap: 0.5rem;
 }
 
-.adventure-button:hover {
+#adventure-button:hover {
   background: rgba(255, 255, 255, 0.3);
   transform: translateY(-3px);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
@@ -189,7 +188,7 @@ img {
   transform: scale(1.02);
 }
 
-.play-button {
+#play-button {
   width: 80px;
   height: 80px;
   background: rgba(255, 255, 255, 0.9);
@@ -296,7 +295,7 @@ img {
   line-height: 1.8;
 }
 
-.challenge-button {
+#challenge-button {
   background: rgba(255, 255, 255, 0.2);
   backdrop-filter: blur(10px);
   color: white;
@@ -308,7 +307,7 @@ img {
   transition: all 0.3s ease;
 }
 
-.challenge-button:hover {
+#challenge-button:hover {
   background: rgba(255, 255, 255, 0.3);
   transform: translateY(-2px);
 }
@@ -369,7 +368,7 @@ img {
   margin-right: auto;
 }
 
-.play-now-button {
+#play-now-button {
   background: var(--main-color);
   padding: 1.2rem 3rem;
   border: none;
@@ -383,7 +382,7 @@ img {
   gap: 0.5rem;
 }
 
-.play-now-button:hover {
+#play-now-button:hover {
   transform: translateY(-3px);
   box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
 }
