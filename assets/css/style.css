@@ -312,12 +312,12 @@ img {
   transform: translateY(-2px);
 }
 
-.universe-locations {
+.universe-ennemiess {
   display: grid;
   gap: 1rem;
 }
 
-.location-card {
+.ennemies-card {
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
   padding: 1.5rem;
@@ -327,12 +327,12 @@ img {
   transition: all 0.3s ease;
 }
 
-.location-card:hover {
+.ennemies-card:hover {
   background: rgba(255, 255, 255, 0.2);
   transform: translateX(10px);
 }
 
-.location-card.main {
+.ennemies-card.main {
   grid-column: 1 / -1;
   text-align: center;
   padding: 2rem;
@@ -340,7 +340,7 @@ img {
   font-weight: 600;
 }
 
-.location-grid {
+.ennemies-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
@@ -468,7 +468,7 @@ footer {
     grid-template-columns: 1fr;
   }
 
-  .location-grid {
+  .ennemies-grid {
     grid-template-columns: 1fr;
   }
 }
